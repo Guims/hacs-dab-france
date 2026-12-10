@@ -21,7 +21,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:11.432861+00:00",
+          "lastChecked": "2026-12-10T18:37:02.735625+00:00",
           "fails": 0
         },
         {
@@ -32,7 +32,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.100098+00:00",
+          "lastChecked": "2026-12-10T18:37:03.341772+00:00",
           "fails": 0
         },
         {
@@ -43,7 +43,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105452+00:00",
+          "lastChecked": "2026-12-10T18:37:03.341797+00:00",
           "fails": 0
         },
         {
@@ -54,7 +54,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105472+00:00",
+          "lastChecked": "2026-12-10T18:37:03.341803+00:00",
           "fails": 0
         }
       ]
@@ -78,7 +78,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105483+00:00",
+          "lastChecked": "2026-12-10T18:37:03.341808+00:00",
           "fails": 0
         },
         {
@@ -89,7 +89,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105492+00:00",
+          "lastChecked": "2026-12-10T18:37:03.349730+00:00",
           "fails": 0
         },
         {
@@ -100,7 +100,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105499+00:00",
+          "lastChecked": "2026-12-10T18:37:03.376006+00:00",
           "fails": 0
         },
         {
@@ -111,7 +111,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105506+00:00",
+          "lastChecked": "2026-12-10T18:37:03.376011+00:00",
           "fails": 0
         }
       ]
@@ -136,7 +136,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105515+00:00",
+          "lastChecked": "2026-12-10T18:37:03.376015+00:00",
           "fails": 0
         },
         {
@@ -147,7 +147,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105522+00:00",
+          "lastChecked": "2026-12-10T18:37:03.570773+00:00",
           "fails": 0
         },
         {
@@ -158,7 +158,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.105530+00:00",
+          "lastChecked": "2026-12-10T18:37:03.807358+00:00",
           "fails": 0
         },
         {
@@ -169,7 +169,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.587939+00:00",
+          "lastChecked": "2026-12-10T18:37:03.807377+00:00",
           "fails": 0
         }
       ]
@@ -193,7 +193,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.587968+00:00",
+          "lastChecked": "2026-12-10T18:37:03.807384+00:00",
           "fails": 0
         },
         {
@@ -204,7 +204,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.750759+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082025+00:00",
           "fails": 0
         },
         {
@@ -215,7 +215,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.795576+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082048+00:00",
           "fails": 0
         },
         {
@@ -226,7 +226,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.795598+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082053+00:00",
           "fails": 0
         }
       ]
@@ -251,7 +251,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.795605+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082057+00:00",
           "fails": 0
         },
         {
@@ -262,7 +262,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.796550+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082061+00:00",
           "fails": 0
         },
         {
@@ -273,7 +273,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.806061+00:00",
+          "lastChecked": "2026-12-10T18:37:04.082065+00:00",
           "fails": 0
         },
         {
@@ -284,7 +284,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.806077+00:00",
+          "lastChecked": "2026-12-10T18:37:04.262225+00:00",
           "fails": 0
         }
       ]
@@ -309,7 +309,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.806085+00:00",
+          "lastChecked": "2026-12-10T18:37:04.262244+00:00",
           "fails": 0
         },
         {
@@ -320,7 +320,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:12.822812+00:00",
+          "lastChecked": "2026-12-10T18:37:04.617342+00:00",
           "fails": 0
         },
         {
@@ -331,7 +331,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:13.412086+00:00",
+          "lastChecked": "2026-12-10T18:37:04.617364+00:00",
           "fails": 0
         },
         {
@@ -342,7 +342,7 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:13.412113+00:00",
+          "lastChecked": "2026-12-10T18:37:04.617369+00:00",
           "fails": 0
         }
       ]
@@ -366,7 +366,7 @@
           "format": "hls",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:13.412121+00:00",
+          "lastChecked": "2026-12-10T18:37:04.617372+00:00",
           "fails": 0
         }
       ]
@@ -391,8 +391,8 @@
           "format": "icecast",
           "quality": "eco",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.000685+00:00",
-          "fails": 0
+          "lastChecked": "2026-12-10T18:37:04.852080+00:00",
+          "fails": 1
         }
       ]
     },
@@ -416,7 +416,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499113+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124481+00:00",
           "fails": 0
         }
       ]
@@ -441,7 +441,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499136+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124503+00:00",
           "fails": 0
         }
       ]
@@ -466,7 +466,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499143+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124507+00:00",
           "fails": 0
         }
       ]
@@ -491,7 +491,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499148+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124511+00:00",
           "fails": 0
         }
       ]
@@ -516,7 +516,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499152+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124513+00:00",
           "fails": 0
         },
         {
@@ -527,7 +527,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.499157+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124516+00:00",
           "fails": 0
         }
       ]
@@ -552,7 +552,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.750960+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124518+00:00",
           "fails": 0
         },
         {
@@ -563,7 +563,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.750987+00:00",
+          "lastChecked": "2026-12-10T18:37:06.124521+00:00",
           "fails": 0
         }
       ]
@@ -587,7 +587,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:14.790693+00:00",
+          "lastChecked": "2026-12-10T18:37:06.714099+00:00",
           "fails": 0
         },
         {
@@ -598,7 +598,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.190479+00:00",
+          "lastChecked": "2026-12-10T18:37:07.002468+00:00",
           "fails": 0
         }
       ]
@@ -624,7 +624,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.190507+00:00",
+          "lastChecked": "2026-12-10T18:37:07.002486+00:00",
           "fails": 0
         },
         {
@@ -635,7 +635,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.627152+00:00",
+          "lastChecked": "2026-12-10T18:37:07.355786+00:00",
           "fails": 0
         }
       ]
@@ -660,7 +660,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.627175+00:00",
+          "lastChecked": "2026-12-10T18:37:07.355812+00:00",
           "fails": 0
         }
       ]
@@ -684,7 +684,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.627182+00:00",
+          "lastChecked": "2026-12-10T18:37:07.355817+00:00",
           "fails": 0
         }
       ]
@@ -709,7 +709,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.829663+00:00",
+          "lastChecked": "2026-12-10T18:37:07.687095+00:00",
           "fails": 0
         }
       ]
@@ -733,7 +733,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.829686+00:00",
+          "lastChecked": "2026-12-10T18:37:07.687116+00:00",
           "fails": 0
         }
       ]
@@ -757,7 +757,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:15.912254+00:00",
+          "lastChecked": "2026-12-10T18:37:07.687119+00:00",
           "fails": 0
         },
         {
@@ -768,7 +768,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:16.033642+00:00",
+          "lastChecked": "2026-12-10T18:37:07.840575+00:00",
           "fails": 0
         }
       ]
@@ -792,7 +792,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:16.033663+00:00",
+          "lastChecked": "2026-12-10T18:37:07.840599+00:00",
           "fails": 0
         }
       ]
@@ -816,7 +816,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:16.294308+00:00",
+          "lastChecked": "2026-12-10T18:37:08.041731+00:00",
           "fails": 0
         }
       ]
@@ -840,7 +840,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.064514+00:00",
+          "lastChecked": "2026-12-10T18:37:09.137773+00:00",
           "fails": 0
         },
         {
@@ -851,7 +851,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.064537+00:00",
+          "lastChecked": "2026-12-10T18:37:09.137798+00:00",
           "fails": 0
         }
       ]
@@ -875,7 +875,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.064544+00:00",
+          "lastChecked": "2026-12-10T18:37:09.137803+00:00",
           "fails": 0
         },
         {
@@ -886,7 +886,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.064549+00:00",
+          "lastChecked": "2026-12-10T18:37:09.137807+00:00",
           "fails": 0
         }
       ]
@@ -910,7 +910,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.303734+00:00",
+          "lastChecked": "2026-12-10T18:37:09.137812+00:00",
           "fails": 0
         }
       ]
@@ -935,7 +935,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.340271+00:00",
+          "lastChecked": "2026-12-10T18:37:09.387579+00:00",
           "fails": 0
         },
         {
@@ -946,7 +946,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.340291+00:00",
+          "lastChecked": "2026-12-10T18:37:09.387598+00:00",
           "fails": 0
         }
       ]
@@ -971,7 +971,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.340298+00:00",
+          "lastChecked": "2026-12-10T18:37:09.387603+00:00",
           "fails": 0
         }
       ]
@@ -995,7 +995,7 @@
           "format": "hls",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.340303+00:00",
+          "lastChecked": "2026-12-10T18:37:09.387607+00:00",
           "fails": 0
         }
       ]
@@ -1020,7 +1020,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.827280+00:00",
+          "lastChecked": "2026-12-10T18:37:10.143127+00:00",
           "fails": 0
         },
         {
@@ -1031,7 +1031,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:17.867803+00:00",
+          "lastChecked": "2026-12-10T18:37:10.143147+00:00",
           "fails": 0
         },
         {
@@ -1042,7 +1042,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:18.465497+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172030+00:00",
           "fails": 0
         }
       ]
@@ -1066,7 +1066,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:18.705966+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172050+00:00",
           "fails": 0
         }
       ]
@@ -1091,7 +1091,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:18.843290+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172053+00:00",
           "fails": 0
         }
       ]
@@ -1115,7 +1115,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459203+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172056+00:00",
           "fails": 0
         },
         {
@@ -1126,7 +1126,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459227+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172059+00:00",
           "fails": 0
         }
       ]
@@ -1151,7 +1151,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459233+00:00",
+          "lastChecked": "2026-12-10T18:37:11.172062+00:00",
           "fails": 0
         }
       ]
@@ -1175,7 +1175,7 @@
           "format": "http",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459239+00:00",
+          "lastChecked": "2026-12-10T18:37:11.354985+00:00",
           "fails": 0
         }
       ]
@@ -1200,7 +1200,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459244+00:00",
+          "lastChecked": "2026-12-10T18:37:11.354998+00:00",
           "fails": 0
         }
       ]
@@ -1224,7 +1224,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459249+00:00",
+          "lastChecked": "2026-12-10T18:37:12.177783+00:00",
           "fails": 0
         },
         {
@@ -1235,7 +1235,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459253+00:00",
+          "lastChecked": "2026-12-10T18:37:12.347855+00:00",
           "fails": 0
         }
       ]
@@ -1259,7 +1259,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459257+00:00",
+          "lastChecked": "2026-12-10T18:37:12.446635+00:00",
           "fails": 0
         },
         {
@@ -1270,7 +1270,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459261+00:00",
+          "lastChecked": "2026-12-10T18:37:12.446656+00:00",
           "fails": 0
         }
       ]
@@ -1294,7 +1294,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459264+00:00",
+          "lastChecked": "2026-12-10T18:37:12.861567+00:00",
           "fails": 0
         },
         {
@@ -1305,7 +1305,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459268+00:00",
+          "lastChecked": "2026-12-10T18:37:12.861586+00:00",
           "fails": 0
         }
       ]
@@ -1329,7 +1329,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459272+00:00",
+          "lastChecked": "2026-12-10T18:37:12.861590+00:00",
           "fails": 0
         },
         {
@@ -1340,7 +1340,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459276+00:00",
+          "lastChecked": "2026-12-10T18:37:12.861592+00:00",
           "fails": 0
         }
       ]
@@ -1365,7 +1365,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459280+00:00",
+          "lastChecked": "2026-12-10T18:37:13.735655+00:00",
           "fails": 0
         },
         {
@@ -1376,7 +1376,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459284+00:00",
+          "lastChecked": "2026-12-10T18:37:13.735675+00:00",
           "fails": 0
         }
       ]
@@ -1401,7 +1401,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:21.459288+00:00",
+          "lastChecked": "2026-12-10T18:37:13.735682+00:00",
           "fails": 0
         }
       ]
@@ -1425,7 +1425,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.308668+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631720+00:00",
           "fails": 0
         }
       ]
@@ -1450,7 +1450,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.308695+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631740+00:00",
           "fails": 0
         }
       ]
@@ -1475,7 +1475,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.335265+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631745+00:00",
           "fails": 0
         }
       ]
@@ -1500,7 +1500,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.438918+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631751+00:00",
           "fails": 0
         }
       ]
@@ -1525,7 +1525,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.650270+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631755+00:00",
           "fails": 0
         }
       ]
@@ -1550,7 +1550,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.650295+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631759+00:00",
           "fails": 0
         }
       ]
@@ -1575,7 +1575,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.650301+00:00",
+          "lastChecked": "2026-12-10T18:37:14.631764+00:00",
           "fails": 0
         }
       ]
@@ -1599,7 +1599,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:22.694987+00:00",
+          "lastChecked": "2026-12-10T18:37:15.125493+00:00",
           "fails": 0
         }
       ]
@@ -1624,7 +1624,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.614232+00:00",
+          "lastChecked": "2026-12-10T18:37:15.909385+00:00",
           "fails": 0
         }
       ]
@@ -1662,8 +1662,8 @@
           "format": "icecast",
           "quality": "std",
           "ok": false,
-          "lastChecked": "2026-12-09T17:03:23.614259+00:00",
-          "fails": 13
+          "lastChecked": "2026-12-10T18:37:15.909410+00:00",
+          "fails": 14
         }
       ]
     },
@@ -1687,7 +1687,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.614266+00:00",
+          "lastChecked": "2026-12-10T18:37:15.909414+00:00",
           "fails": 0
         }
       ]
@@ -1711,7 +1711,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.614270+00:00",
+          "lastChecked": "2026-12-10T18:37:15.909418+00:00",
           "fails": 0
         }
       ]
@@ -1736,7 +1736,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.614274+00:00",
+          "lastChecked": "2026-12-10T18:37:15.909433+00:00",
           "fails": 0
         }
       ]
@@ -1760,7 +1760,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.735980+00:00",
+          "lastChecked": "2026-12-10T18:37:16.173842+00:00",
           "fails": 0
         }
       ]
@@ -1784,7 +1784,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.852526+00:00",
+          "lastChecked": "2026-12-10T18:37:16.222006+00:00",
           "fails": 0
         },
         {
@@ -1795,7 +1795,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.890995+00:00",
+          "lastChecked": "2026-12-10T18:37:16.238736+00:00",
           "fails": 0
         },
         {
@@ -1806,7 +1806,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.891020+00:00",
+          "lastChecked": "2026-12-10T18:37:16.373063+00:00",
           "fails": 0
         }
       ]
@@ -1830,7 +1830,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:23.891028+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195791+00:00",
           "fails": 0
         }
       ]
@@ -1854,7 +1854,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:24.310189+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195815+00:00",
           "fails": 0
         }
       ]
@@ -1878,7 +1878,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:24.785086+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195819+00:00",
           "fails": 0
         }
       ]
@@ -1902,7 +1902,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:24.785112+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195823+00:00",
           "fails": 0
         }
       ]
@@ -1938,7 +1938,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257365+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195826+00:00",
           "fails": 0
         }
       ]
@@ -1963,7 +1963,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257393+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195829+00:00",
           "fails": 0
         }
       ]
@@ -1987,7 +1987,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257402+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195832+00:00",
           "fails": 0
         }
       ]
@@ -2037,7 +2037,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257406+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195834+00:00",
           "fails": 0
         }
       ]
@@ -2061,7 +2061,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257411+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195837+00:00",
           "fails": 0
         }
       ]
@@ -2086,7 +2086,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257415+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195839+00:00",
           "fails": 0
         }
       ]
@@ -2111,7 +2111,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.257418+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195841+00:00",
           "fails": 0
         }
       ]
@@ -2173,7 +2173,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.626031+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195844+00:00",
           "fails": 0
         }
       ]
@@ -2210,7 +2210,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.775524+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195848+00:00",
           "fails": 0
         }
       ]
@@ -2234,7 +2234,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.775546+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195851+00:00",
           "fails": 0
         }
       ]
@@ -2284,7 +2284,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.775552+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195854+00:00",
           "fails": 0
         }
       ]
@@ -2308,7 +2308,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.775564+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195856+00:00",
           "fails": 0
         },
         {
@@ -2319,7 +2319,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.864046+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195858+00:00",
           "fails": 0
         }
       ]
@@ -2344,7 +2344,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.864081+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195862+00:00",
           "fails": 0
         }
       ]
@@ -2369,7 +2369,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.947898+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195865+00:00",
           "fails": 0
         }
       ]
@@ -2393,7 +2393,7 @@
           "format": "http",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:25.947922+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195867+00:00",
           "fails": 0
         }
       ]
@@ -2418,8 +2418,8 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:27.026811+00:00",
-          "fails": 1
+          "lastChecked": "2026-12-10T18:37:25.195870+00:00",
+          "fails": 0
         }
       ]
     },
@@ -2455,7 +2455,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:27.026835+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195872+00:00",
           "fails": 0
         },
         {
@@ -2466,7 +2466,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:27.026843+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195875+00:00",
           "fails": 0
         }
       ]
@@ -2490,7 +2490,7 @@
           "format": "icecast",
           "quality": "max",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:27.026851+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195876+00:00",
           "fails": 0
         },
         {
@@ -2501,7 +2501,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:27.169678+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195879+00:00",
           "fails": 0
         }
       ]
@@ -2525,7 +2525,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924690+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195881+00:00",
           "fails": 0
         }
       ]
@@ -2549,7 +2549,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924714+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195883+00:00",
           "fails": 0
         },
         {
@@ -2560,7 +2560,7 @@
           "format": "http",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924722+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195887+00:00",
           "fails": 0
         }
       ]
@@ -2585,7 +2585,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924728+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195889+00:00",
           "fails": 0
         }
       ]
@@ -2621,7 +2621,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924733+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195892+00:00",
           "fails": 0
         }
       ]
@@ -2645,7 +2645,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924737+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195894+00:00",
           "fails": 0
         }
       ]
@@ -2670,7 +2670,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924741+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195897+00:00",
           "fails": 0
         }
       ]
@@ -2694,7 +2694,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924745+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195899+00:00",
           "fails": 0
         }
       ]
@@ -2730,7 +2730,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924750+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195901+00:00",
           "fails": 0
         },
         {
@@ -2741,7 +2741,7 @@
           "format": "icecast",
           "quality": "std",
           "ok": true,
-          "lastChecked": "2026-12-09T17:03:35.924755+00:00",
+          "lastChecked": "2026-12-10T18:37:25.195903+00:00",
           "fails": 0
         }
       ]
@@ -2760,8 +2760,8 @@
           "codec": "MP3",
           "format": "icecast",
           "ok": false,
-          "fails": 18,
-          "lastChecked": "2026-12-09T17:03:35.924760+00:00"
+          "fails": 19,
+          "lastChecked": "2026-12-10T18:37:25.195905+00:00"
         },
         {
           "url": "https://str0.creacast.com/rts-national.mp3",
@@ -2769,7 +2769,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924765+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195907+00:00"
         }
       ]
     },
@@ -2799,7 +2799,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924769+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195910+00:00"
         }
       ]
     },
@@ -2819,7 +2819,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924773+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195912+00:00"
         }
       ]
     },
@@ -2838,7 +2838,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924777+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195913+00:00"
         }
       ]
     },
@@ -2868,7 +2868,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924781+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195915+00:00"
         }
       ]
     },
@@ -2898,7 +2898,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924786+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195917+00:00"
         }
       ]
     },
@@ -2927,7 +2927,7 @@
           "format": "icecast",
           "ok": true,
           "fails": 0,
-          "lastChecked": "2026-12-09T17:03:35.924790+00:00"
+          "lastChecked": "2026-12-10T18:37:25.195919+00:00"
         }
       ]
     },
